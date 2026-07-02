@@ -29,7 +29,7 @@ env:
   UPLOAD_WETRANSFER: false
   UPLOAD_RELEASE: true
   TZ: Asia/Shanghai
-  DOCKER_BUILD_SH: bulid.sh
+  DOCKER_BUILD_SH: build.sh
   CACHE_TOOLCHAIN: true
   FILES: immortalwrt/files
 
