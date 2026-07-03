@@ -18,7 +18,7 @@ function git_sparse_clone() {
   cd .. && rm -rf $repodir
 }
 
-git clone https://github.com/zzsj0928/luci-app-pushbot package/luci-app-pushbot
+git clone https://github.com/zyqfork/luci-app-pushbot package/luci-app-pushbot
 
 rm -rf package/feeds/luci/luci-app-openclash/
 git_sparse_clone master https://github.com/vernesong/OpenClash luci-app-openclash
