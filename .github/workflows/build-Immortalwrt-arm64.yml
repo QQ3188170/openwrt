@@ -157,7 +157,7 @@ jobs:
       if: env.UPLOAD_RELEASE == 'true' && !cancelled()
       run: |
         echo -e "✅ Immortalwrt-24.10-arm64 \n" >> release.txt
-        echo "release_tag=$(date +"%Y.%m.%d-%H%M"-Immortalwrt-24.10)" >> $GITHUB_OUTPUT
+        echo "release_tag=$(date +"%Y.%m.%d-%H%M"-Immortalwrt-24.10-arm64)" >> $GITHUB_OUTPUT
         echo "status=success" >> $GITHUB_OUTPUT
 
     - name: 发布新版固件
