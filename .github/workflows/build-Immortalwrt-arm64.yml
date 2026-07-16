@@ -16,9 +16,6 @@ permissions: write-all
 on:
   repository_dispatch:
   workflow_dispatch:
-  schedule:
-    - cron: 0 0 */3 * *
-      timezone: Asia/Shanghai
 
 env:
   REPO_URL: https://github.com/immortalwrt/immortalwrt
