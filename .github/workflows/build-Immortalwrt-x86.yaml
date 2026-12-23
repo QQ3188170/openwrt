@@ -16,7 +16,7 @@ on:
 
 env:
   REPO_URL: https://github.com/immortalwrt/immortalwrt
-  REPO_BRANCH: openwrt-24.10
+  REPO_BRANCH: openwrt-25.12
   FEEDS_CONF: feeds.conf.default
   CONFIG_FILE: immortalwrt/x86.config
   DIY_P1_SH: immortalwrt/diy-part1.sh
@@ -81,7 +81,7 @@ jobs:
       uses: klever1988/cachewrtbuild@main
       with:
         ccache: 'true'
-        mixkey: 'immortalwrt-24.10_x86-64'
+        mixkey: 'immortalwrt-25.12_x86-64'
         prefix: ${{ env.OPENWRT_PATH }}      
         
     - name: 安装外部插件
@@ -143,8 +143,8 @@ jobs:
       id: tag
       if: env.UPLOAD_RELEASE == 'true' && !cancelled()
       run: |
-        echo -e "✅ Immortalwrt-24.10-x86-64 \n" >> release.txt
-        echo "release_tag=$(date +"%Y.%m.%d-%H%M"-Immortalwrt-24.10-x86-64)" >> $GITHUB_OUTPUT
+        echo -e "✅ Immortalwrt-25.12-x86-64 \n" >> release.txt
+        echo "release_tag=$(date +"%Y.%m.%d-%H%M"-Immortalwrt-25.12-x86-64)" >> $GITHUB_OUTPUT
         echo "status=success" >> $GITHUB_OUTPUT
 
     - name: 发布新版固件
